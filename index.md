@@ -6,7 +6,6 @@
 
 <p align="center"
   <strong> KBOCC Business Student  -  FAST Lab Intern
-</p>
 
 <h2 align= "left"> About Me
 
