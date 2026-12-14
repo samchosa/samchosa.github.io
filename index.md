@@ -23,4 +23,16 @@ My current goal is to turn all my interests and experiences into a mission that 
 
 <h2 align= "left"> Featured Work/Studies </h2>  
 
+Responsible AI Checklists
+Practical tools designed to help people ask informed questions about responsible AI use and development.
+
+AIM AHEAD BUILD-NET-AI Program Trainee
+
+SPARK Program Trainee
+
+'Sams Steak Bites'
+Provide a healthy eating option alongside my father's food vending business 'Rez Robins'
+
+
+
  
