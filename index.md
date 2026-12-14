@@ -5,8 +5,22 @@
 <h1 align= "center"> Boozhoo, Sam indizhinikaaz👌</h1>
 
 <p align="center">
-  <strong> KBOCC Business Student  -  FAST Lab Intern
+  <strong> KBOCC Business Student  -  FAST Lab Intern  -  Entreprenuer
 
-<h2 align= "left"> About Me
+<h2 align= "left"> About Me </h2>  
 
+My name is Samuel Chosa, I am a KBOCC Business Administration student and also a FAST Lab intern. 
 
+Some of my interests are:
+
+*Anishinaabe culture and values
+
+*All things business, entrepreneurship 
+
+*Health and wellbeing.
+
+My current goal is to turn all my interests and experiences into a mission that helps identify and intervene in health disparities among Indigenous communities. I believe an entreprenuerial mindset will be extremely impactful in helping me achieve this mission because entrepreneurs see all opportunities and possibilities and work to connect the dots for what makes the most sense.  
+
+<h2 align= "left"> Featured Work/Studies </h2>  
+
+ 
