@@ -4,7 +4,6 @@
 
 <h1 align= "center"> Boozhoo, Sam indizhinikaaz👌</h1>
 
-<p align="center"
   <strong> KBOCC Business Student  -  FAST Lab Intern
 
 <h2 align= "left"> About Me
